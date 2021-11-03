@@ -6,8 +6,6 @@
   - [Cancelling a Code Review](https://github.com/Bwc9876/CodeReview/wiki/Cancelling-a-Code-Review)
   - [Viewing a Completed Code Review](https://github.com/Bwc9876/CodeReview/wiki/Viewing-Completed-Reviews)
 - [Reviewer Help](https://github.com/Bwc9876/CodeReview/wiki/Reviewer-Help)
-  - [Create a new review](https://github.com/Bwc9876/CodeReview/wiki/Requesting-a-Code-Review)
-  - [Cancel ongoing reviews](https://github.com/Bwc9876/CodeReview/wiki/Cancelling-a-Code-Review)
   - [Accept Available Reviews](https://github.com/Bwc9876/CodeReview/wiki/Accepting-Reviews)
   - [Abandoning Reviews](https://github.com/Bwc9876/CodeReview/wiki/Abandoning-Reviews)
   - [Grading Reviews](https://github.com/Bwc9876/CodeReview/wiki/Grading-Reviews)
