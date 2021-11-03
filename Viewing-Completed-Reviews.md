@@ -1,4 +1,4 @@
-To view Reviews that have been graded, look for the review in the "Completed Reviews" section.
+To view Reviews that have been graded, look for the review in the "Completed Reviews" section.  
 {!View-Completed-Home.png!}  
 If the review you're looking for is older, click the "View All" link to view all old reviews.  
 {!View-Completed-Link.png!}  
