@@ -13,7 +13,7 @@
   - [Grading Reviews](https://github.com/Bwc9876/CodeReview/wiki/Grading-Reviews)
   - [Viewing a Completed Code Review](https://github.com/Bwc9876/CodeReview/wiki/Viewing-Completed-Reviews)
 # Instructors
-- [Instructor Home](https://github.com/Bwc9876/CodeReview/wiki/The-Instructor-Home-Screen)
+- [The Instructor Home Screen](https://github.com/Bwc9876/CodeReview/wiki/The-Instructor-Home-Screen)
 - Reviews
   - [Viewing Completed Reviews](#)
   - [Deleting Reviews](#)
