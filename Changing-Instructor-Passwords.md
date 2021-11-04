@@ -7,6 +7,7 @@ Then, follow the interactive prompt to change the password.
 new password: ***********
 confirm new password: ***********
 ```
-The instructor can now use the new password to log in.
+The instructor can now use the new password to log in.  
+Note changing non-instructor passwords has to be done through ActiveDirectory.
 
  
