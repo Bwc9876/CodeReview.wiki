@@ -26,6 +26,6 @@
   - [Making A User A Reviewer](https://github.com/Bwc9876/CodeReview/wiki/Making-A-User-A-Reviewer)
 # Administrators
 - [Updating the app](https://github.com/Bwc9876/CodeReview/wiki/Updating-The-App)
-- [Setting up an instructor user](#)
+- [Setting up an instructor user](https://github.com/Bwc9876/CodeReview/wiki/Creating-An-Instructor-User)
 - [Changing instructor passwords](#)
 - [Additional Notes](#)
