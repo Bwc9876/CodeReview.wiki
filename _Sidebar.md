@@ -15,8 +15,8 @@
 # Instructors
 - [The Instructor Home Screen](https://github.com/Bwc9876/CodeReview/wiki/The-Instructor-Home-Screen)
 - Reviews
-  - [Viewing Completed Reviews](#)
-  - [Deleting Reviews](#)
+  - [Viewing Completed Reviews](https://github.com/Bwc9876/CodeReview/wiki/Viewing-Completed-Reviews-(Instructor))
+  - [Deleting Reviews](https://github.com/Bwc9876/CodeReview/wiki/Deleting-Reviews)
 - [Rubric Help](#)
 - [User Help](#)
 # Administrators
