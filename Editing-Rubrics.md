@@ -1,5 +1,5 @@
 To edit a rubric, click the "edit" link to the right of the rubric.  
-{!Review-Edit.png!}
+{!Rubric-Edit.png!}
     
 **Important Note**  
 When editing a rubric that reviews are using, grades will be updated under the following rules:  
