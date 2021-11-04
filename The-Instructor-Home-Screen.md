@@ -1,0 +1,8 @@
+The instructor home screen provides a view of all ongoing and completed reviews for both AM and PM.  
+{!Instructor-Home.png!}  
+  
+1. View Rubrics
+2. View Users
+3. Logout of CodeReview
+4. View Ongoing and Completed Reviews For AM
+5. View Ongoing and Completed Reviews For PM
