@@ -27,5 +27,4 @@
 # Administrators
 - [Updating the app](https://github.com/Bwc9876/CodeReview/wiki/Updating-The-App)
 - [Setting up an instructor user](https://github.com/Bwc9876/CodeReview/wiki/Creating-An-Instructor-User)
-- [Changing instructor passwords](#)
-- [Additional Notes](#)
+- [Changing instructor passwords](https://github.com/Bwc9876/CodeReview/wiki/Changing-Instructor-Passwords)
