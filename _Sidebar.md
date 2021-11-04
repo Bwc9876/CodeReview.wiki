@@ -18,9 +18,9 @@
   - [Viewing Completed Reviews](https://github.com/Bwc9876/CodeReview/wiki/Viewing-Completed-Reviews-(Instructor))
   - [Deleting Reviews](https://github.com/Bwc9876/CodeReview/wiki/Deleting-Reviews)
 - Rubrics
-  - [Adding Rubrics](#)
-  - [Editing Rubrics](#)
-  - [Deleting Rubrics](#)
+  - [Adding Rubrics](https://github.com/Bwc9876/CodeReview/wiki/Creating-Rubrics)
+  - [Editing Rubrics](https://github.com/Bwc9876/CodeReview/wiki/Editing-Rubrics)
+  - [Deleting Rubrics](https://github.com/Bwc9876/CodeReview/wiki/Deleting-Rubrics)
 - [User Help](#)
 # Administrators
 - [Setting up the project on IIS](#)
