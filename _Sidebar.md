@@ -21,7 +21,9 @@
   - [Adding Rubrics](https://github.com/Bwc9876/CodeReview/wiki/Creating-Rubrics)
   - [Editing Rubrics](https://github.com/Bwc9876/CodeReview/wiki/Editing-Rubrics)
   - [Deleting Rubrics](https://github.com/Bwc9876/CodeReview/wiki/Deleting-Rubrics)
-- [User Help](#)
+- Users
+  - [Changing A User's Session](#)
+  - [Making A User A Reviewer](#)
 # Administrators
 - [Setting up the project on IIS](#)
 - [Updating the app](#)
