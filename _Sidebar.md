@@ -1,3 +1,4 @@
+# [Home](https://github.com/Bwc9876/CodeReview/wiki)
 # Students
 - [Logging In](https://github.com/Bwc9876/CodeReview/wiki/Logging-In-(Student))
 - [Student Help](https://github.com/Bwc9876/CodeReview/wiki/Student-Help)
