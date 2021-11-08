@@ -1,6 +1,6 @@
 In the event that an instructor has lost their password, navigate to the CodeReview folder and open a new powershell window  
 ```sh
-python manage.py changepassword {instructor's username}
+python manage.py changepassword {instructors username}
 ```
 Then, follow the interactive prompt to change the password. 
 ```sh
