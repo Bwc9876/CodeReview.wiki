@@ -13,6 +13,7 @@
   - [Grading Reviews](https://github.com/Bwc9876/CodeReview/wiki/Grading-Reviews)
   - [Viewing a Completed Code Review](https://github.com/Bwc9876/CodeReview/wiki/Viewing-Completed-Reviews)
 # Instructors
+- [Logging In](https://github.com/Bwc9876/CodeReview/wiki/Logging-In-(Instructor))
 - [The Instructor Home Screen](https://github.com/Bwc9876/CodeReview/wiki/The-Instructor-Home-Screen)
 - Reviews
   - [Viewing Completed Reviews](https://github.com/Bwc9876/CodeReview/wiki/Viewing-Completed-Reviews-(Instructor))
