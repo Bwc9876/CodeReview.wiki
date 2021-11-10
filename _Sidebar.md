@@ -22,7 +22,6 @@
   - [Editing Rubrics](https://github.com/Bwc9876/CodeReview/wiki/Editing-Rubrics)
   - [Deleting Rubrics](https://github.com/Bwc9876/CodeReview/wiki/Deleting-Rubrics)
 - Users
-  - [Changing A User's Session](https://github.com/Bwc9876/CodeReview/wiki/Changing-A-User's-Session)
   - [Making A User A Reviewer](https://github.com/Bwc9876/CodeReview/wiki/Making-A-User-A-Reviewer)
 # Administrators
 - [Updating the app](https://github.com/Bwc9876/CodeReview/wiki/Updating-The-App)
