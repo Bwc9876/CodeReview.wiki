@@ -1,4 +1,3 @@
-# THIS PAGE IS A WORK IN PROGRESS
 ## Preface
 This is a pretty long process and easy to mess up, so make sure you know how to use IIS and python beforehand
 ## Dependencies
