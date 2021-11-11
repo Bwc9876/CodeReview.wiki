@@ -44,7 +44,13 @@ $Env:KEY=VALUE
 Make a new line for each environment variable.  
 We have now set up our environment variables.  
 ## Database
-Next up, we'll set up our database, start off by opening a new powershell window and navigating to the CodeReview folder and executing the following.
+Now you'll need to install MySQL server to the system, you'll need the "MySQL Server" and "MySQL Workbench" components.  
+After you've installed the server, create a user on it that has full permissions.  
+Put the username and password in the DATABASE_USERNAME and DATABASE_PASSWORD environment variables respectively.  
+Then, create a database **and make sure to name it "codereview"**.  
+Make sure the user you configured also has full permissions on the database.  
+## Database Migrations
+Next up, we'll set up our newly created database, start off by opening a new powershell window and navigating to the CodeReview folder and executing the following.
 ```sh
 ./venv/Scripts/activate.ps1
 ./env.ps1
@@ -71,4 +77,42 @@ This will output a string that looks like this:
 C:/path/to/CodeReview/venv/bin/python.exe|C:/path/to/CodeReview/venv/lib/site-packages/wfastcgi.py
 ```
 Note that if you need quotes (either of the paths have spaces), you'll need to replace them with the xml quote escape: `&quot;`.  
- 
+Save this string as you'll need it in the next step.  
+## web.config
+Next you'll need to create a file named "web.config" in the CodeReview folder, and fill it out with the following
+```xml
+  <configuration>
+  <system.webServer>
+    <handlers>
+      <add name="Python FastCGI"
+           path="*"
+           verb="*"
+           modules="FastCgiModule"
+           scriptProcessor="paste the string from the wfastcgi step here"
+           resourceType="Unspecified"
+           requireAccess="Script" />
+    </handlers>
+  </system.webServer>
+
+  <appSettings>
+    <!-- Required settings -->
+    <add key="WSGI_HANDLER" value="CodeReview.wsgi.application" />
+    <add key="PYTHONPATH" value="C:\path\to\CodeReview" />
+    <add key="DJANGO_SETTINGS_MODULE" value="CodeReview.settings" />
+
+    <!-- Optional settings -->
+    <add key="WSGI_LOG" value="C:\Logs\code_review.txt" />
+    <add key="WSGI_RESTART_FILE_REGEX" value=".*((\.py)|(\.config))$" />
+    <add key="APPINSIGHTS_INSTRUMENTATIONKEY" value="__instrumentation_key__" />    
+    <add key="WSGI_PTVSD_SECRET" value="__secret_code__" />
+    <add key="WSGI_PTVSD_ADDRESS" value="ipaddress:port" />
+  </appSettings>
+</configuration>
+```
+## IIS
+Now we'll finally add the IIS website, navigate to IIS and click "New Site", when asked for the physical path, enter the path to the CodeReview folder.  
+## IIS Static files
+Next we need to setup static files on the site, right click the site and click "Add virtual directory", set the path of it to your STATIC_DIR environment variable.
+This will enable IIS to host static files.
+## Complete
+Setup has now been completed, you can start the site from IIS and access it with the port you configured. 
