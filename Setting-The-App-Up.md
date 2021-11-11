@@ -60,4 +60,15 @@ Before closing the powershell window from the database section, run the followin
 python manage.py collectstatic
 ```
 Say yes to any warnings about overriding old files.  
-We've now set up our static files.  
+We've now set up our static files. 
+## wfastcgi
+Next up, you'll need to open an **administrator** powershell window in the CodeReview folder.  
+```sh
+python ./venv/Scripts/wfastcgi-enable.py
+```
+This will output a string that looks like this:
+```
+C:/path/to/CodeReview/venv/bin/python.exe|C:/path/to/CodeReview/venv/lib/site-pacakages/wfastcgi.py
+```
+Note that if you need quotes (either of the paths have spaces), you'll need to replace them with the xml quote escape: `&quot;`.  
+ 
