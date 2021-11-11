@@ -23,7 +23,8 @@
   - [Editing Rubrics](https://github.com/Bwc9876/CodeReview/wiki/Editing-Rubrics)
   - [Deleting Rubrics](https://github.com/Bwc9876/CodeReview/wiki/Deleting-Rubrics)
 - Users
-  - [Making A User A Reviewer](https://github.com/Bwc9876/CodeReview/wiki/Making-A-User-A-Reviewer)
+  - [Marking a User as a Reviewer](https://github.com/Bwc9876/CodeReview/wiki/Making-A-User-A-Reviewer)
+  - [User Cleanup](https://github.com/Bwc9876/CodeReview/wiki/Cleaning-Up-Users)
 # Administrators
 - [Environment Variables](https://github.com/Bwc9876/CodeReview/wiki/Environment-Variables)
 - [ActiveDirectory Schema](https://github.com/Bwc9876/CodeReview/wiki/ActiveDirectory-Schema)
