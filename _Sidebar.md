@@ -25,4 +25,6 @@
 - Users
   - [Making A User A Reviewer](https://github.com/Bwc9876/CodeReview/wiki/Making-A-User-A-Reviewer)
 # Administrators
+- [ActiveDirectory Schema](https://github.com/Bwc9876/CodeReview/wiki/ActiveDirectory-Schema)
+- [Setting Up The App](https://github.com/Bwc9876/CodeReview/wiki/Setting-The-App-Up)
 - [Updating the app](https://github.com/Bwc9876/CodeReview/wiki/Updating-The-App)
