@@ -34,7 +34,7 @@ pip install wfastcgi
 ```
 Now we have our dependencies installed.  
 ## Setting up the environment
-Now we'll need to setup environment variables, look at the [environment variables](https://github.com/Bwc9876/CodeReview#environment-variables) section of the README for more info on what each one does.  
+Now we'll need to setup environment variables, look at the [environment variables](https://github.com/Bwc9876/CodeReview/wiki/Environment-Variables) page for more info on what each one does.  
 Now, create a new file in the CodeReview folder named "env.ps1".  
 Fill it out in this format, replacing KEY with the environment variable's name and VALUE with it's value.  
 ```ps
