@@ -68,7 +68,7 @@ python ./venv/Scripts/wfastcgi-enable.py
 ```
 This will output a string that looks like this:
 ```
-C:/path/to/CodeReview/venv/bin/python.exe|C:/path/to/CodeReview/venv/lib/site-pacakages/wfastcgi.py
+C:/path/to/CodeReview/venv/bin/python.exe|C:/path/to/CodeReview/venv/lib/site-packages/wfastcgi.py
 ```
 Note that if you need quotes (either of the paths have spaces), you'll need to replace them with the xml quote escape: `&quot;`.  
  
