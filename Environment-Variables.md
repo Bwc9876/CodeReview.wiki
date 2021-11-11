@@ -1,4 +1,4 @@
-This page outlines what each environment variable is used for.  
+This page outlines what each environment variable is used for in production.  
   
 
 | Name               | Description                                                                          | Choices                   | Default            |
