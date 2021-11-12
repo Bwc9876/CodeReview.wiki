@@ -5,6 +5,7 @@ This page outlines what each environment variable is used for in production.
 |--------------------|--------------------------------------------------------------------------------------|---------------------------|--------------------|
 | DEV_STAGE          | The current stage of development                                                     | Dev, Prod, GH-ACTIONS     | Dev                |
 | PRODUCTION_HOST    | The host name to use in the production environment                                   | N/A                       | localhost          |
+| SECURITY           | What security context we're in, when using HTTPS, set it to SECURE                   | NONE or SECURE            | NONE
 | SECRET_KEY         | Key to use in production as the Django secret key                                    | [generator](https://djecrety.ir/)                 | insecure key       |
 | STATIC_DIR         | A path to the directory to collect static files to                                   | N/A                       | ./collected-static |
 | EMAIL_HOST         | The email server host we're connecting to                                            | N/A                       | N/A                |
