@@ -113,5 +113,28 @@ Now we'll finally add the IIS website, navigate to IIS and click "New Site", whe
 ## IIS Static files
 Next we need to setup static files on the site, right click the site and click "Add virtual directory", set the path of it to your STATIC_DIR environment variable.
 This will enable IIS to host static files.
+## Testing
+Now that everything is configured, it's recommended you run tests ensure everything is working correctly.  
+Start off by opening a new powershell window in the CodeReview folder and running the following:
+```sh
+./venv/Scripts/activate.ps1
+./env.ps1
+```
+Then (making sure that IIS is stopped beforehand), run:
+```sh
+python manage.py test
+```
+If the tests pass, you should see something like the following:
+```
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+..............................................................................................................
+----------------------------------------------------------------------
+Ran 110 tests in 10.167s
+
+OK
+Destroying test database for alias 'default'...
+```
+If the tests do not pass, check your configuration to ensure it's correct.  If you have issues, create a [new issue](https://github.com/Bwc9876/CodeReview/issues/new) with the `help` label
 ## Complete
 Setup has now been completed, you can start the site from IIS and access it with the port you configured. 
