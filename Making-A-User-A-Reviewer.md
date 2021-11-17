@@ -1,2 +1,2 @@
 To make designate a user as a reviewer, click the toggle switch next to their names.  
-![Click the toggle switch](https://github.com/Bwc9876/CodeReview/blob/deb04983bda673d0600350c104a26c791f004d3c/concept/Wiki%20Images/User-Reviewer.png)
+![Click the toggle switch](https://github.com/Bwc9876/CodeReview/blob/master/concept/Wiki%20Images/User-Reviewer.png)
