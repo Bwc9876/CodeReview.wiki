@@ -3,7 +3,7 @@ This page outlines what each environment variable is used for in production.
 
 | Name               | Description                                                                          | Choices                   | Default            |
 |--------------------|--------------------------------------------------------------------------------------|---------------------------|--------------------|
-| DEV_STAGE          | The current stage of development                                                     | Dev, Prod, GH-ACTIONS     | Dev                |
+| DEV_STAGE          | The current stage of development                                                     | Dev, Prod, GH_TEST    | Dev                |
 | PRODUCTION_HOST    | The host name to use in the production environment                                   | N/A                       | localhost          |
 | SECURITY           | What security context we're in, when using HTTPS, set it to SECURE                   | NONE or SECURE            | NONE
 | SECRET_KEY         | Key to use in production as the Django secret key                                    | [generator](https://djecrety.ir/)                 | insecure key       |
