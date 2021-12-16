@@ -122,7 +122,7 @@ Start off by opening a new powershell window in the CodeReview folder and runnin
 ```
 Then (making sure that IIS is stopped beforehand), run:
 ```sh
-python manage.py test
+python run_tests.py
 ```
 If the tests pass, you should see something like the following:
 ```
