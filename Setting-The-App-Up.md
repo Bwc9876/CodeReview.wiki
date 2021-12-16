@@ -23,7 +23,7 @@ Now that we made the virtual environment, we need to activate it, this is done b
 ```sh
 ./venv/Scripts/activate.ps1
 ```
-Now you should see (venv) in the current line, this indicated the environment was activated successfully.  
+Now you should see (venv) in the current line, this indicates the environment was activated successfully.  
 Now we need to install dependencies, this is done by running:
 ```sh
 pip install -r requirements.txt
