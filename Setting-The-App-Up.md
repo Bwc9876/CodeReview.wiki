@@ -6,7 +6,7 @@ You'll need to install the following:
 - Python 3.9: To run the app
 - MySQL Server: To act as the database
 - IIS: To host the site
-- ActiveDirectory (can be on a different server): To authenticate with
+- ActiveDirectory (can be on a different machine): To authenticate with
 ## Setting up the project folder
 First and foremost, you need to download the code, navigate to the folder where you want the code to be downloaded and run the following:
 ```sh
