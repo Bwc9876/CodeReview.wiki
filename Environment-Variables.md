@@ -10,6 +10,7 @@ This page outlines what each environment variable is used for in production.
 | STATIC_DIR         | A path to the directory to collect static files to                                   | N/A                       | ./collected-static |
 | EMAIL_HOST         | The email server host we're connecting to                                            | N/A                       | N/A                |
 | EMAIL_USER         | The email we'll use to send notifications, this should be the **full** email address | N/A                       | N/A                |
+| EMAIL_ALIAS        | The address to use as an alias when sending notifications                            | N/A                       | The value of EMAIL_USER |
 | EMAIL_PASS         | The password to use for the email                                                    | N/A                       | N/A                |
 | EMAIL_DOMAIN       | The domain to use when generating student emails                                     | N/A                       | example.com        |
 | EMAIL_ADMIN_DOMAIN | The domain to use when generating instructor emails                                  | N/A                       | admin.example.com  |
