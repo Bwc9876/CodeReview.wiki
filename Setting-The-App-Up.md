@@ -1,5 +1,12 @@
 ## Preface
 This is a pretty long process and easy to mess up, so make sure you know how to use IIS and python beforehand
+### Note about python
+Throughout this tutorial we'll use the command `python`, however on some machines this command can point to the wrong version of python and you may need to use `python3` in place of it.
+To determine if you need to use `python3`, run the following:
+```
+python --version
+```
+If this outputs a number that starts with 2 (ex: 2.7), you'll need to use the `python3` command instead.  
 ## Dependencies
 You'll need to install the following:
 - Git: To download the app
