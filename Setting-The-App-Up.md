@@ -11,6 +11,7 @@ If this outputs a number that starts with 2 (ex: 2.7), you'll need to use the `p
 You'll need to install the following:
 - Git: To download the app
 - Python 3.9: To run the app
+- Pipenv: To manage packages
 - MySQL Server: To act as the database
 - IIS: To host the site
 - ActiveDirectory (can be on a different machine): To authenticate with
@@ -21,31 +22,26 @@ git clone https://github.com/Bwc9876/CodeReview.git
 cd CodeReview
 ```
 This will download the app.  
-Next up, you'll want to create a python virtual environment to run the app in, you can do this by running the following:
+Install pipenv if you haven't:
 ```sh
-python -m venv venv
+python -m pip install pipenv
 ```
-This will create a new folder named "venv" in the app directory.  
+Next up, you'll want to create a pipenv environment:
+```sh
+pipenv install
+```  
 Now that we made the virtual environment, we need to activate it, this is done by running:
 ```sh
-./venv/Scripts/activate.ps1
+pipenv shell
 ```
 Now you should see "(venv)" in the current line, this indicates the environment was activated successfully.  
-Now we need to install dependencies, this is done by running:
-```sh
-pip install -r requirements.txt
-```
-In addition, run the following to install wfastcgi, which we use to host the app on IIS
-```sh
-pip install wfastcgi
-```
 Now we have our dependencies installed.  
 ## Setting up the environment
 Now we'll need to setup environment variables, look at the [environment variables](https://github.com/Bwc9876/CodeReview/wiki/Environment-Variables) page for more info on what each one does.  
-Now, create a new file in the CodeReview folder named "env.ps1".  
+Now, create a new file in the CodeReview folder named ".env".  
 Fill it out in this format, replacing KEY with the environment variable's name and VALUE with it's value.  
 ```ps
-$Env:KEY="VALUE"
+KEY=VALUE
 ```
 Make a new line for each environment variable.  
 We have now set up our environment variables.  
@@ -58,8 +54,7 @@ Make sure the user you configured also has full permissions on the database.
 ## Database Migrations
 Next up, we'll set up our newly created database, start off by opening a new powershell window and navigating to the CodeReview folder and executing the following.
 ```sh
-./venv/Scripts/activate.ps1
-./env.ps1
+pipenv shell
 ```
 Now, run the following to set up the database.  
 ```sh
@@ -76,7 +71,7 @@ We've now set up our static files.
 ## wfastcgi
 Next up, you'll need to open an **administrator** powershell window in the CodeReview folder.  
 ```sh
-python ./venv/Scripts/wfastcgi-enable.py
+pipenv run wfastcgi-enable
 ```
 This will output a string that looks like this:
 ```
@@ -124,8 +119,7 @@ This will enable IIS to host static files.
 Now that everything is configured, it's recommended you run tests ensure everything is working correctly.  
 Start off by opening a new powershell window in the CodeReview folder and running the following:
 ```sh
-./venv/Scripts/activate.ps1
-./env.ps1
+pipenv shell
 ```
 Then (making sure that IIS is stopped beforehand), run:
 ```sh
