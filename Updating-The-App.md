@@ -9,8 +9,7 @@ git pull
 This will pull changes off of GitHub.  
 Before running any statements below, make sure you've activated the virtual environment by running
 ```sh
-.\venv\Scripts\activate.ps1
-.\env.ps1
+pipenv shell
 ```  
 This will ensure that you have access to the correct python environment with the `python` command.  
   
@@ -20,7 +19,7 @@ python manage.py migrate
 ```  
 Then, update any static files
 ```sh
-python manage.py collectstatic
+python manage.py collectstatic --no-input
 ```
 (say yes to any warnings about overriding old files.)  
   
