@@ -3,8 +3,8 @@ This is a pretty long process and easy to mess up, so make sure you know how to 
 ### Note about python
 Throughout this tutorial we'll use the command `python`, however on some machines this command can point to the wrong version of python and you may need to use `python3` in place of it.
 To determine if you need to use `python3`, run the following:
-```
-python --version
+```shell
+$ python --version
 ```
 If this outputs a number that starts with 2 (ex: 2.7), you'll need to use the `python3` command instead.  
 ## Dependencies
@@ -17,22 +17,22 @@ You'll need to install the following:
 - ActiveDirectory (can be on a different machine): To authenticate with
 ## Setting up the project folder
 First and foremost, you need to download the code, navigate to the folder where you want the code to be downloaded and run the following:
-```sh
-git clone https://github.com/Bwc9876/CodeReview.git
-cd CodeReview
+```shell
+$ git clone https://github.com/Bwc9876/CodeReview.git
+$ cd CodeReview
 ```
 This will download the app.  
 Install pipenv if you haven't:
-```sh
-python -m pip install pipenv
+```shell
+$ python -m pip install pipenv
 ```
 Next up, you'll want to create a pipenv environment:
-```sh
-pipenv install
+```shell
+$ pipenv install
 ```  
 Now that we made the virtual environment, we need to activate it, this is done by running:
-```sh
-pipenv shell
+```shell
+$ pipenv shell
 ```
 Now you should see "(venv)" in the current line, this indicates the environment was activated successfully.  
 Now we have our dependencies installed.  
@@ -40,7 +40,7 @@ Now we have our dependencies installed.
 Now we'll need to setup environment variables, look at the [environment variables](https://github.com/Bwc9876/CodeReview/wiki/Environment-Variables) page for more info on what each one does.  
 Now, create a new file in the CodeReview folder named ".env".  
 Fill it out in this format, replacing KEY with the environment variable's name and VALUE with it's value.  
-```ps
+```
 KEY=VALUE
 ```
 Make a new line for each environment variable.  
@@ -53,25 +53,25 @@ Then, create a database **and make sure to name it "codereview"**.
 Make sure the user you configured also has full permissions on the database.  
 ## Database Migrations
 Next up, we'll set up our newly created database, start off by opening a new powershell window and navigating to the CodeReview folder and executing the following.
-```sh
-pipenv shell
+```shell
+$ pipenv shell
 ```
 Now, run the following to set up the database.  
-```sh
-python manage.py migrate
+```shell
+$ python manage.py migrate
 ```
 This will create the necessary tables for the app.  
 ## Static files
 Before closing the powershell window from the database section, run the following to copy static files to the proper folder.  
-```sh
-python manage.py collectstatic
+```shell
+$ python manage.py collectstatic
 ```
 Say yes to any warnings about overriding old files.  
 We've now set up our static files. 
 ## wfastcgi
 Next up, you'll need to open an **administrator** powershell window in the CodeReview folder.  
-```sh
-pipenv run wfastcgi-enable
+```shell
+$ pipenv run wfastcgi-enable
 ```
 This will output a string that looks like this:
 ```
@@ -118,12 +118,12 @@ This will enable IIS to host static files.
 ## Testing
 Now that everything is configured, it's recommended you run tests ensure everything is working correctly.  
 Start off by opening a new powershell window in the CodeReview folder and running the following:
-```sh
-pipenv shell
+```shell
+$ pipenv shell
 ```
 Then (making sure that IIS is stopped beforehand), run:
-```sh
-python run_tests.py
+```shell
+$ python run_tests.py
 ```
 If the tests pass, you should see something like the following:
 ```
