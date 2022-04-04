@@ -10,7 +10,7 @@ If this outputs a number that starts with 2 (ex: 2.7), you'll need to use the `p
 ## Dependencies
 You'll need to install the following:
 - Git: To download the app
-- Python 3.9: To run the app
+- Python 3.10: To run the app
 - Pipenv: To manage packages
 - MySQL Server: To act as the database
 - IIS: To host the site
